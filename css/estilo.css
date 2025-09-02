@@ -1,0 +1,148 @@
+header {
+  background: rgba(0,0,0,0.9);
+  width: 100%;
+  height: auto;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+}
+
+body {
+  margin: 0;
+  padding-top: 80px; /* espacio para que no tape el header */
+}
+
+nav {
+  float: left;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+nav ul li {
+  float: left;
+  font-family: Arial, sans-serif;
+  font-size: var(--tamaño);
+  transition: background 0.3s;
+}
+
+nav ul li a {
+  display: block;
+  padding: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li:hover {
+  background: var(--tit);
+}
+
+/* --- sección principal --- */
+section {
+  margin: 0 auto;
+  display: block;
+  width: 70%;
+  height: auto;
+  background-image: url(https://i.pinimg.com/564x/61/1c/e9/611ce959681e3a4fc2164543e7c43491.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.contenedor {
+  width: 70%;
+  height: auto;
+  background-color: var(--cont);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* --- imágenes --- */
+.imgs-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.imgs-container img {
+  width: 400px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* --- variables CSS --- */
+:root {
+  --cont: #f0e9e1ad;
+  --tamaño: 20px;
+  --tit: #ecd6bcf5;
+}
+
+h1 {
+  font-size: 2em;
+  text-align: center;
+  background-color: var(--tit);
+  margin: 0;
+  padding: 10px;
+}
+
+/* propiedades registradas */
+@property --cont {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f0e9e1ad;
+}
+
+@property --tit {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #ecd6bcf5;
+}
+
+@property --tamaño {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 20px;
+}
+
+/* --- responsive --- */
+@media (max-width: 600px) {
+  .contenedor {
+    color: black;
+    background-color: rgb(137, 249, 62);
+  }
+
+  .inicio-btn {
+    right: 10px;
+    bottom: 20px;
+  }
+}
+
+/* --- botón de inicio --- */
+.inicio-btn {
+  width: 200px;
+  padding: 10px 15px;
+  background-color: #997C5F;
+  font-family: "Caveat", cursive;
+  color: aliceblue;
+  border-radius: 10px;
+  position: fixed;
+  right: -90px;
+  bottom: 50px;
+  transition: right 0.3s ease;
+}
+
+.inicio-btn a {
+  color: white;
+  text-decoration: none;
+}
+
+.inicio-btn:hover {
+  right: -10px;
+}
